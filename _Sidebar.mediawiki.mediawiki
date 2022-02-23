@@ -1,1 +1,38 @@
-.. contents::
+[[.. contents::]]
+
+<code>Source code</code>
+
+[[A]]
+
+
+<li class="Box-row px-2 py-2">
+          <div class="details-reset" open="">
+    <div class="d-flex flex-items-start">
+      <div class="p-2 mt-n1 mb-n1 ml-n1 btn btn-octicon js-wiki-sidebar-toc-toggle-chevron-button ">
+        <svg style="box-sizing: content-box; color: var(--color-icon-primary);" width="16" height="16" viewBox="0 0 16 16" fill="none" data-view-component="true" class="js-wiki-sidebar-toc-spinner mr-0 v-align-text-bottom anim-rotate" hidden="">
+  <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-opacity="0.25" stroke-width="2" vector-effect="non-scaling-stroke"></circle>
+  <path d="M15 8a7.002 7.002 0 00-7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
+</svg>
+        <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-triangle-down js-wiki-sidebar-toc-toggle-chevron mr-0 js-wiki-sidebar-toc-toggle-chevron-open">
+    <path d="M4.427 7.427l3.396 3.396a.25.25 0 00.354 0l3.396-3.396A.25.25 0 0011.396 7H4.604a.25.25 0 00-.177.427z"></path>
+</svg>
+      </div>
+      <a class="flex-1 py-1 text-bold" href="/nlwillia/scratch/wiki/A">A</a>
+    </div>
+
+
+      <ul class="list-style-none mx-4 px-1">
+      <li class="my-2" style="padding-left: 0px;">
+        <a class="Link--primary" data-hydro-click="{&quot;event_type&quot;:&quot;analytics.event&quot;,&quot;payload&quot;:{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null,&quot;originating_url&quot;:&quot;https://github.com/nlwillia/scratch/wiki/A/_toc&quot;,&quot;user_id&quot;:803755}}" data-hydro-click-hmac="28f9e4b5daab455f61e4dcd7f405759a05e30e45f311a8a8b1b7bbb873163f6e" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/nlwillia/scratch/wiki/A#heading-1">Heading 1</a>
+      </li>
+      <li class="my-2" style="padding-left: 0px;">
+        <a class="Link--primary" data-hydro-click="{&quot;event_type&quot;:&quot;analytics.event&quot;,&quot;payload&quot;:{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null,&quot;originating_url&quot;:&quot;https://github.com/nlwillia/scratch/wiki/A/_toc&quot;,&quot;user_id&quot;:803755}}" data-hydro-click-hmac="28f9e4b5daab455f61e4dcd7f405759a05e30e45f311a8a8b1b7bbb873163f6e" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/nlwillia/scratch/wiki/A#heading-2">Heading 2</a>
+      </li>
+      <li class="my-2" style="padding-left: 0px;">
+        <a class="Link--primary" data-hydro-click="{&quot;event_type&quot;:&quot;analytics.event&quot;,&quot;payload&quot;:{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null,&quot;originating_url&quot;:&quot;https://github.com/nlwillia/scratch/wiki/A/_toc&quot;,&quot;user_id&quot;:803755}}" data-hydro-click-hmac="28f9e4b5daab455f61e4dcd7f405759a05e30e45f311a8a8b1b7bbb873163f6e" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/nlwillia/scratch/wiki/A#heading-3">Heading 3</a>
+      </li>
+  </ul>
+
+</div>
+
+        </li>
